@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "4.3",
-    "generated_at": "2026-12-28T20:50:12.465003+00:00",
+    "generated_at": "2026-12-29T18:00:32.580672+00:00",
     "sources": {
       "ARCA": {
         "ok": true,
@@ -766,20 +766,6 @@
       "source": "https://web.arba.gov.ar/vencimientos-contribuyentes-convenio"
     },
     {
-      "org": "ARCA",
-      "cat": "monotributo",
-      "title": "Monotributo",
-      "period": "Pago mensual",
-      "date": "2026-12-21",
-      "rows": [
-        [
-          "Todas las terminaciones",
-          "21/12/2026"
-        ]
-      ],
-      "source": "https://ftp.arca.gob.ar/monotributo/default.asp"
-    },
-    {
       "org": "ARBA",
       "cat": "convenio",
       "title": "Convenio Multilateral",
@@ -834,6 +820,20 @@
         ]
       ],
       "source": "https://web.arba.gov.ar/vencimientos-contribuyentes-locales"
+    },
+    {
+      "org": "ARCA",
+      "cat": "monotributo",
+      "title": "Monotributo",
+      "period": "Pago mensual",
+      "date": "2027-01-20",
+      "rows": [
+        [
+          "Todas las terminaciones",
+          "20/01/2027"
+        ]
+      ],
+      "source": "https://ftp.arca.gob.ar/monotributo/default.asp"
     },
     {
       "org": "ARCA",
