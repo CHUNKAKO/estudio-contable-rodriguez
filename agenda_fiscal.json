@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "4.3",
-    "generated_at": "2026-12-31T17:54:15.061978+00:00",
+    "generated_at": "2027-01-01T18:13:09.664884+00:00",
     "sources": {
       "ARCA": {
         "ok": true,
@@ -662,28 +662,6 @@
       "source": "https://web.arba.gov.ar/vencimientos-contribuyentes-convenio"
     },
     {
-      "org": "ARCA",
-      "cat": "seguridad_social",
-      "title": "Cargas Sociales - SICOSS F.931",
-      "period": "Noviembre/2026",
-      "date": "2026-12-09",
-      "rows": [
-        [
-          "0-1-2-3",
-          "09/12/2026"
-        ],
-        [
-          "4-5-6",
-          "10/12/2026"
-        ],
-        [
-          "7-8-9",
-          "11/12/2026"
-        ]
-      ],
-      "source": "https://seti.afip.gob.ar/av/seleccionVencimientos.do"
-    },
-    {
       "org": "ARBA",
       "cat": "automotor",
       "title": "Automotor / Patentes",
@@ -764,6 +742,28 @@
         ]
       ],
       "source": "https://web.arba.gov.ar/vencimientos-contribuyentes-convenio"
+    },
+    {
+      "org": "ARCA",
+      "cat": "seguridad_social",
+      "title": "Cargas Sociales - SICOSS F.931",
+      "period": "Diciembre/2026",
+      "date": "2027-01-11",
+      "rows": [
+        [
+          "0-1-2-3",
+          "11/01/2027"
+        ],
+        [
+          "4-5-6",
+          "12/01/2027"
+        ],
+        [
+          "7-8-9",
+          "13/01/2027"
+        ]
+      ],
+      "source": "https://seti.afip.gob.ar/av/seleccionVencimientos.do"
     },
     {
       "org": "ARBA",
